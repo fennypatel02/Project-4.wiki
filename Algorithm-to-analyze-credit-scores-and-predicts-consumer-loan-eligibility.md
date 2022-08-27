@@ -1,7 +1,7 @@
 # **Project Proposal**
 
 ## Team Members: 
-Ali Sa, Fenny Patel, Parisa Ch, Luis Hernandez, Vasanta P  
+Ali Sa, Fenny Patel, Parisa Ch, Luis Hernandez, Vasanta Prayaga  
 
 **To do: Find a problem, Find a dataset/data source, Data exploration, Analyze the dataset, Visualizations,  Build Machine learning to predict loan eligibility,Slides, Readme  **
 
